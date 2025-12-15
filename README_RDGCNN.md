@@ -1,0 +1,1 @@
+python main_training_script.py --data_dir ./modelnet40_ply_hdf5_2048 --epochs 100 --batch_size 32 --learning_rate 0.1 --k 20 --rank 12 --dropout 0.5 --scheduler cosine --step_size 20 --gamma 0.5 --enable_real_time_vis
